@@ -1,6 +1,6 @@
 {
   "name": "feladatok",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Send, follow and work on end-to-end encrypted feladatok.com tasks. Encryption runs on your machine; the server only ever receives ciphertext.",
   "author": {
     "name": "3-Star Solutions Kft.",
