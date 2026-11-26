@@ -1,0 +1,22 @@
+{
+  "name": "feladatok",
+  "version": "1.0.0",
+  "description": "Send, follow and work on end-to-end encrypted feladatok.com tasks. Encryption runs on your machine; the server only ever receives ciphertext.",
+  "author": {
+    "name": "3-Star Solutions Kft.",
+    "url": "https://feladatok.com"
+  },
+  "homepage": "https://feladatok.com/sugo#ugynokok",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "tasks",
+    "end-to-end-encryption"
+  ],
+  "network": {
+    "hosts": [
+      "feladatok.com",
+      "registry.npmjs.org"
+    ]
+  }
+}

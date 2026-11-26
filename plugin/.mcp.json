@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "feladatok": { "command": "npx", "args": ["-y", "@feladatok/mcp"] }
+  }
+}

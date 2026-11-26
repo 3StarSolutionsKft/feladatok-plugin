@@ -1,0 +1,13 @@
+{
+  "name": "feladatok",
+  "description": "feladatok.com: end-to-end encrypted tasks shared by link, for AI agents.",
+  "owner": { "name": "3-Star Solutions Kft.", "url": "https://feladatok.com" },
+  "plugins": [
+    {
+      "name": "feladatok",
+      "source": "./plugin",
+      "description": "Send, follow and work on end-to-end encrypted feladatok.com tasks. Encryption runs on your machine.",
+      "category": "productivity"
+    }
+  ]
+}
